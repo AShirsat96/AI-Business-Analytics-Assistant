@@ -275,9 +275,6 @@ https://aniketdshirsat.com
 💼 LinkedIn  
 https://www.linkedin.com/in/aniketshirsatsg/
 
-📧 Email  
-aniketdshirsat@hotmail.com
-
 ---
 
 # License
