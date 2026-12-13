@@ -1,6 +1,6 @@
 # AI Business Analytics Assistant
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1.0-blue)
 ![Chainlit](https://img.shields.io/badge/Chainlit-2.9-orange)
 ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-green)
@@ -11,6 +11,48 @@
 A multi-agent **Text-to-SQL analytics assistant**. Ask a business question in plain English. A LangGraph workflow checks that the question is in scope, writes a SQLite query, validates it as read-only, runs it, and fixes its own SQL errors. It then explains the result and, when a chart helps, draws an interactive Plotly chart. Everything streams live into a Chainlit chat UI.
 
 > **Proprietary IP Note:** The production maritime SaaS code (Nautarex) is private. This repository shows the same Text-to-SQL architecture on public and synthetic datasets.
+
+---
+
+## Application Demo
+
+The following demonstrations use a synthetic maritime fleet
+operations database and showcase the end-to-end workflow:
+natural language queries, SQL generation, analytical insights
+and interactive Plotly visualizations.
+
+### Demo 1 — Vessel Fuel Consumption and Efficiency
+
+**Question:** Compare total fuel consumed and fuel per nautical
+mile across all vessels.
+
+**Generated SQL Query**
+
+![SQL Generation](Screenshots/Question1_Part1.png)
+
+**Analytical Insights**
+
+![Fuel Consumption Analysis](Screenshots/Question1_Part2.png)
+
+**Interactive Scatter Chart**
+
+![Fuel Efficiency Visualization](Screenshots/Question1_Part3.png)
+
+### Demo 2 — Bunkering Expenditure by Port and Fuel Grade
+
+**Question:** Show total bunkering spend by port and fuel grade.
+
+**Generated SQL Query**
+
+![SQL Generation](Screenshots/Question2_Part1.png)
+
+**Analytical Insights**
+
+![Bunkering Expenditure Analysis](Screenshots/Question2_Part2.png)
+
+**Interactive Bar Chart**
+
+![Bunkering Expenditure Visualization](Screenshots/Question2_Part3.png)
 
 ---
 
@@ -164,7 +206,7 @@ AI-Business-Analytics-Assistant/
 ## About the Author
 
 **Aniket Shirsat** - AI Engineer | Data Scientist | Generative AI
-🌐 https://aniketdshirsat.com · 💼 https://www.linkedin.com/in/aniketshirsatsg/ · 📧 aniketdshirsat@hotmail.com
+🌐 https://aniketdshirsat.com · 💼 https://www.linkedin.com/in/aniketshirsatsg/ 
 
 ## License
 MIT
