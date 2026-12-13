@@ -10,8 +10,6 @@
 
 A multi-agent **Text-to-SQL analytics assistant**. Ask a business question in plain English. A LangGraph workflow checks that the question is in scope, writes a SQLite query, validates it as read-only, runs it, and fixes its own SQL errors. It then explains the result and, when a chart helps, draws an interactive Plotly chart. Everything streams live into a Chainlit chat UI.
 
-> **Proprietary IP Note:** The production maritime SaaS code (Nautarex) is private. This repository shows the same Text-to-SQL architecture on public and synthetic datasets.
-
 ---
 
 ## Application Demo
